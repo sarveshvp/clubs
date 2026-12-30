@@ -3,15 +3,67 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A simple HTML, CSS, and JavaScript web project.">
-    <title>Clubs</title>
+    <meta name="description" content="Discover clubs and find a community that shares your interests.">
+    <title>Clubs | Find Your Community</title>
     <link rel="stylesheet" href="css/styles.css">
     <script src="js/main.js" defer></script>
   </head>
-  <body>
-    <main id="app">
-      <h1>Clubs</h1>
-      <p>Your web project is ready.</p>
-    </main>
+  <body class="home-page">
+    <div class="home-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Clubs home">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>Clubs</span>
+        </a>
+        <a class="header-home" href="clubs.html">Explore clubs <span aria-hidden="true">&rarr;</span></a>
+      </header>
+      <main id="app" class="home-main">
+        <section class="home-hero" aria-labelledby="home-title">
+          <div class="home-copy">
+            <!-- <p class="eyebrow">Make this year yours</p>
+            <h1 id="home-title">Find your thing.<br>Find your people.</h1>
+            <p class="home-lede">Into dance, drama, ASL—or still figuring it out? Explore after-school clubs, try something new, and meet people who are into it too.</p> -->
+            <a class="button" href="clubs.html">Explore all 7 clubs <span aria-hidden="true">&rarr;</span></a>
+                          <p class="board-label">PICK YOUR NEXT ADVENTURE</p>
+
+                          <p class="home-note"><span class="note-dot" aria-hidden="true"></span>Show up curious. Start anywhere.</p>
+          </div>
+          <!-- <div class="home-visual" aria-hidden="true">
+            <div class="visual-orbit orbit-one"></div>
+            <div class="visual-orbit orbit-two"></div>
+            <div class="interest-board">
+              <p class="board-title">Your after-school, your way.</p>
+              <div class="interest-chips">
+                <span>Dance</span>
+                <span>ASL</span>
+                <span>Drama</span>
+              </div>
+              <div class="board-footer">
+                <span class="board-dot"></span>
+                <span>Try something. Meet someone.</span>
+              </div>
+            </div> -->
+          </div>
+        </section>
+        <section class="home-highlights" aria-label="What you can do">
+          <article class="highlight-card">
+            <span class="highlight-number">01</span>
+            <h2>Try something different</h2>
+            <p>From ASL to dance and drama, find an activity that sparks your interest.</p>
+          </article>
+          <article class="highlight-card">
+            <span class="highlight-number">02</span>
+            <h2>Meet your people</h2>
+            <p>Share an interest, make new friends, and learn from each other.</p>
+          </article>
+          <article class="highlight-card">
+            <span class="highlight-number">03</span>
+            <h2>Jump in your way</h2>
+            <p>Check out each club, see what it’s about, and find out how to get involved.</p>
+          </article>
+        </section>
+      </main>
+      <footer class="directory-footer">A community for every kind of curiosity.</footer>
+    </div>
   </body>
 </html>

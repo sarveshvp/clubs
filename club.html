@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Club details, contact information, and meeting schedule.">
+    <title>Club Details | Clubs</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/view-mode.js" defer></script>
+    <script src="js/club.js" defer></script>
+  </head>
+  <body>
+    <main id="club-detail" class="hero detail-page">
+      <div class="role-picker">
+        <div class="role-switch" role="group" aria-label="Choose a view">
+          <span class="role-switch-label">View as</span>
+          <button type="button" data-view-mode="student" aria-pressed="true">Student</button>
+          <button type="button" data-view-mode="teacher" aria-pressed="false">Teacher</button>
+        </div>
+        <span class="role-status" data-role-status role="status" aria-live="polite"></span>
+      </div>
+      <a class="button" href="clubs.html"><span aria-hidden="true">&larr;</span> All clubs</a>
+      <header class="detail-heading">
+        <h1 id="club-name">Club details</h1>
+        <p id="club-description">Loading club information…</p>
+      </header>
+      <section id="contact-section" class="detail-section">
+        <h2>Who to contact</h2>
+        <p id="club-contact"></p>
+        <p class="interest-form-note">
+          <span class="interest-form-link">Interest form</span>
+          <span class="interest-form-status">Coming soon</span>
+        </p>
+      </section>
+      <section id="student-schedule" class="detail-section">
+        <h2>Meeting schedule</h2>
+        <p id="student-schedule-summary" role="status" aria-live="polite">Loading schedule…</p>
+      </section>
+      <section id="teacher-schedule" class="detail-section" hidden>
+        <h2>Edit meeting schedule</h2>
+        <p class="schedule-help">Choose a date and time that works for your group. Your changes are saved in this browser.</p>
+        <form id="schedule-form">
+          <div class="schedule-fields">
+            <label for="meeting-date">Meeting date
+              <input id="meeting-date" name="date" type="date">
+            </label>
+            <label for="meeting-time">Meeting time
+              <input id="meeting-time" name="time" type="time">
+            </label>
+          </div>
+          <button class="button" type="submit">Save schedule</button>
+          <p id="schedule-status" class="schedule-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
